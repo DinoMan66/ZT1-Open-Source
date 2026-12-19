@@ -3,6 +3,8 @@
 A work-in-progress **matching decompilation** of *Zoo Tycoon* (2001, Blue Fang Games / Microsoft),
 Complete Collection `zoo.exe`.
 
+NOTICE: Due to complications with how tricky MSVC is with generating code, I have decided to put this project on hiatus. I'm focusing all of my efforts on JPOG Resurrected in the meantime. I'll get back to this once JPOG Resurrected is completed.
+
 Hello everyone. I'm rather new to all of this so please bear with me. This is the second decompilation project I've started, with Claude serving as a valuable assistant.
 
 The goal is readable C++ source that, compiled with the original compiler (Visual C++ 6.0 SP3),
